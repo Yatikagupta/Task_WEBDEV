@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+  background-color: #ffffff;
+}
+
+/* Navbar using inline / inline-block (no flex) */
+.navbar {
+  height: 10vh;
+  padding: 0 4vw;
+  line-height: 10vh;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.logo,
+.nav-links,
+.user-name {
+  display: inline-block;
+  vertical-align: middle;
+  line-height: normal;
+}
+
+.logo {
+  width: 20%;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.nav-links {
+  width: 58%;
+  text-align: center;
+}
+
+.nav-links a {
+  display: inline;
+  margin: 0 1.2vw;
+  text-decoration: none;
+  color: #374151;
+}
+
+.user-name {
+  width: 20%;
+  text-align: right;
+  font-weight: 600;
+}
+
+/* Hero section: two side-by-side divs inside 90vh */
+.hero {
+  height: 90vh;
+  padding: 4vh 4vw;
+  font-size: 0; /* removes whitespace gap between inline-block divs */
+}
+
+.hero-left,
+.hero-right {
+  display: inline-block;
+  vertical-align: middle;
+  height: 100%;
+  font-size: 1rem;
+}
+
+.hero-left {
+  width: 52%;
+  padding-right: 3vw;
+  padding-top: 18vh;
+}
+
+.hero-left h1 {
+  font-size: 2.5rem;
+  line-height: 1.15;
+  margin-bottom: 2.5vh;
+}
+
+.hero-left p {
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 3.5vh;
+}
+
+.cta-btn {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.hero-right {
+  width: 48%;
+  text-align: center;
+}
+
+.hero-right img {
+  width: 100%;
+  height: 100%;
+  max-height: 78vh;
+  object-fit: cover;
+  border-radius: 12px;
+}
